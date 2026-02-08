@@ -1,0 +1,54 @@
+Python is a high-level, interpreted, object-oriented,portable, and general-purpose programming language used for developing software, web applications, data analysis, artificial intelligence, and automation.
+It was developed by Guido van Rossum in 1991.
+
+4 / 2 = 2.0  float value
+4 // 2  = 2 integer value
+
+2 * 2 * 2 = 8 = 2 ** 3
+
+
+It covers arithmetic operations (+, -,* , /), integer division (//), modulus (%), exponents (**), and order of operations using parentheses. It also explains strings, the print() function, string concatenation (+), repetition (), new lines (\n), and raw strings (r). 
+
+variable :-
+
+variables in Python as containers used to store values like integers and strings. It shows how to assign and reassign values to variables. It also introduces the use of _ to store the previous result in Python.
+ 
+String :-
+
+Strings are immutable (cannot be changed directly) It also demonstrates string concatenation and the use of the len() function to find the length of a string.
+
+
+List:-
+
+Lists are created using square brackets [] and can store multiple values of different data types, including integers, floats, strings, and even other lists. Elements are accessed using indexing (starting from 0), negative indexing (from the end), and slicing to get sublists. Lists are mutable, meaning their values can be changed after creation.
+
+Common list methods include:
+nums = [10, 20, 30]
+append() to add an element at the end,   nums.append(40)        nums =  [10, 20, 30, 40]
+
+insert() to add at a specific index,      nums.insert(1, 15)    nums =  [10, 15, 20, 30, 40]
+
+remove() to delete by value,              nums.remove(20)       nums =  [10, 15, 30, 40]
+
+pop() to remove by index (or last element by default),  
+ nums.pop()              removes last → [10, 15, 30]
+nums.pop(1)              removes index 1 → [10, 30]
+
+del to delete multiple elements or sublists,      del nums[0]            nums =  [30]
+extend() to add multiple values,                 nums.extend([50, 60])  nums =  [30, 50, 60]
+sort() to arrange elements in ascending order.   nums.sort()            nums = [30, 50, 60]
+
+Built-in functions used with lists are min(), max(), and sum().
+
+
+Tuple :-
+
+Iteration in tuple is faster than List so we use tuple.
+
+Tuples are similar to lists because they store multiple values, but they are immutable, meaning their values cannot be changed after creation. Tuples are defined using round brackets (), and elements can be accessed using indexing with square brackets []. They provide methods like count() to count occurrences of an element and index() to find the position of an element. Tuples are recommended when you need a fixed collection of values that should not be modified and when faster iteration is preferred.
+
+
+
+Set:-
+
+Sets are collections of unique elements defined using curly brackets {}. They do not maintain any specific order, so the sequence of elements may change when printed.Sets use hashing for faster performance and quick value access. Indexing is not supported because sets are unordered. While individual values cannot be changed, elements can be added using add() and removed using pop() or remove().
